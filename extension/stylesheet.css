@@ -1,0 +1,18 @@
+/* Everything is in em, so it grows with the screen: extension.js sets the size
+ * of 1em (10px on a 1080p screen). Only labels may change their font-size.
+ * The colors that can be set with Nix are listed in ../package.nix. */
+
+.desktop-clock-time {
+    font-size: 15em;
+    font-weight: 200;
+    font-feature-settings: "tnum";
+    color: #ffffff;
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+
+.desktop-clock-date {
+    font-size: 2.4em;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.88);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+}

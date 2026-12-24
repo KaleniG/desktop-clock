@@ -1,0 +1,7 @@
+{
+  "uuid": "desktop-clock@kalenig.github.io",
+  "name": "Desktop Clock",
+  "description": "A large clock with the date, on the desktop.",
+  "shell-version": ["51"],
+  "url": "https://github.com/KaleniG/desktop-clock"
+}
